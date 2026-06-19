@@ -1,0 +1,6 @@
+services:
+  dashboard:
+    build: .
+    image: xlu-spy-react-dashboard
+    ports:
+      - "8080:8080"
